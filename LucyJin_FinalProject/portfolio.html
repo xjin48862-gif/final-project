@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | Lucy Jin</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<a class="brand" href="index.html">Lucy Jin</a>
+<nav aria-label="Main"><ul><li><a href="index.html">About</a></li><li><a href="experience.html">Experience</a></li><li><a href="portfolio.html" aria-current="page">Portfolio</a></li></ul></nav>
+<button type="button" id="theme" aria-pressed="false">Dark mode</button>
+</header>
+<main id="main">
+<h1>Portfolio</h1>
+<nav class="jump" aria-label="On this page"><a href="#videos">Videos</a> <a href="#photos">Photos</a></nav>
+<section id="videos" aria-labelledby="h-v"><h2 id="h-v">Videos</h2><div class="grid two">
+<figure><video controls playsinline preload="metadata" width="720" height="1280" poster="images/stage-poster.jpg" aria-label="Stage solo"><source src="media/stage.mp4" type="video/mp4">Your browser does not support video.</video><figcaption>Stage solo. A solo dance in a black fringe dress in a theater. Press play for music.</figcaption></figure>
+<figure><video controls playsinline preload="metadata" width="720" height="1280" poster="images/studio-poster.jpg" aria-label="Studio session"><source src="media/studio.mp4" type="video/mp4">Your browser does not support video.</video><figcaption>Studio session. A dance routine in a mirrored studio. Press play for music.</figcaption></figure></div></section>
+<section id="photos" aria-labelledby="h-p"><h2 id="h-p">Photos</h2>
+<div class="filters" role="group" aria-label="Filter photos"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="dance" aria-pressed="false">Dance</button><button type="button" data-filter="events" aria-pressed="false">Events</button></div>
+<p id="count" aria-live="polite">Showing 5 photos</p>
+<div class="grid"><figure data-kind="dance"><img src="images/spot-1x.jpg" srcset="images/spot-1x.jpg 1x, images/spot-2x.jpg 2x" width="800" height="534" alt="Lucy dancing under a spotlight with a red flower in her hair"><figcaption>Solo performance</figcaption></figure><figure data-kind="dance"><img src="images/curtain-1x.jpg" srcset="images/curtain-1x.jpg 1x, images/curtain-2x.jpg 2x" width="600" height="433" alt="Lucy entering the stage through dark curtains"><figcaption>Opening entrance</figcaption></figure><figure data-kind="dance"><img src="images/duet-1x.jpg" srcset="images/duet-1x.jpg 1x, images/duet-2x.jpg 2x" width="700" height="438" alt="Two dancers, in white and black, performing hand in hand"><figcaption>Duet</figcaption></figure><figure data-kind="events"><img src="images/host-1x.jpg" srcset="images/host-1x.jpg 1x, images/host-2x.jpg 2x" width="500" height="752" alt="Lucy hosting a graduation ceremony with a microphone and cue card"><figcaption>Hosting the ceremony</figcaption></figure><figure data-kind="events"><img src="images/honor-1x.jpg" srcset="images/honor-1x.jpg 1x, images/honor-2x.jpg 2x" width="500" height="750" alt="Lucy holding her diploma and wearing an honors sash"><figcaption>Honor Diploma</figcaption></figure></div></section>
+</main>
+<footer>
+<p>Contact: <a href="mailto:xjin48862@gmail.com">xjin48862@gmail.com</a> | <a href="https://www.linkedin.com/in/jinxi20071129/">LinkedIn</a> | <a href="https://www.instagram.com/lucy_jin1129/">Instagram</a></p>
+<p><small>© 2026 Lucy Jin. Fonts: Bodoni Moda and Figtree (SIL Open Font License).</small></p>
+</footer>
+</body>
+</html>
